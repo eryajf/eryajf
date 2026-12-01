@@ -4,7 +4,6 @@
 
 Pull requests:
 
-- <a href="https://github.com/opsre/cloud_dns_exporter/pull/32">#32</a>: 🔧 chore(deps): 更新 Go 模块依赖版本。
 - <a href="https://github.com/eryajf/kite-desktop/pull/3">#3</a>: fix: 移除一些不用的内容
 - <a href="https://github.com/eryajf/kite-desktop/pull/8">#8</a>: feat(auth): 支持桌面本地模式与匿名访问
 - <a href="https://github.com/eryajf/kite-desktop/pull/9">#9</a>: feat(desktop): 补齐桌面宿主能力与运行时契约说明
