@@ -1,0 +1,23 @@
+<!-- https://github.com/DenverCoder1/readme-typing-svg/ -->
+<svg xmlns='http://www.w3.org/2000/svg'
+    xmlns:xlink='http://www.w3.org/1999/xlink'
+    viewBox='0 0 500 60'
+    style='background-color: #00000000;'
+    width='500px' height='60px'>
+
+
+                                <path id='path0'>
+                            <!-- Single line -->
+                                <animate id='d0' attributeName='d' begin='0s;d0.end'
+                    dur='10000ms' fill='remove'
+                    values='m0,30 h0 ; m0,30 h500 ; m0,30 h500 ; m0,30 h0' keyTimes='0;0.56;0.86;1' />
+                    </path>
+    <text font-family='"Handlee", monospace' fill='#36BCF7' font-size='30'
+        dominant-baseline='middle'
+        x='50%' text-anchor='middle'
+        letter-spacing='normal'>
+        <textPath xlink:href='#path0'>
+            行者常至，为者常成！
+        </textPath>
+    </text>
+</svg>

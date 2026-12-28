@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Handlee&weight=100&size=30&duration=7000&pause=3000&center=true&vCenter=true&width=500&height=60&lines=%E8%A1%8C%E8%80%85%E5%B8%B8%E8%87%B3%EF%BC%8C%E4%B8%BA%E8%80%85%E5%B8%B8%E6%88%90%EF%BC%81)](https://git.io/typing-svg)
+[![行者常至，为者常成！](./images/typing.svg)](https://git.io/typing-svg)
 
 <img src="https://cnb.cool/66666/resource/-/git/raw/main/img/hengtiao.gif"
 width="100%"  height="2">
@@ -29,7 +29,7 @@ width="100%"  height="2">
 
 >[![](https://img.shields.io/github/stars/eryajf?color=fefb7b&logo=Undertale)](https://github.com/eryajf)[![](https://img.shields.io/github/stars/opsre?color=fefb7b&logo=Undertale)](https://github.com/opsre)
 [![](https://img.shields.io/github/followers/eryajf?color=27da6b&logo=Handshake)](https://github.com/eryajf?tab=followers)
-[![Eryajf HitCount](https://views.whatilearened.today/views/github/eryajf/eryajf.svg)](https://github.com/eryajf)<br>
+[![Eryajf HitCount](https://camo.githubusercontent.com/35ef6ffc53c929c244c3d6860c652615b8307486b780314226a30a0bc7d5856d/68747470733a2f2f76696577732e77686174696c656172656e65642e746f6461792f76696577732f6769746875622f657279616a662f657279616a662e737667)](https://github.com/eryajf)<br>
 >[![Auth](https://img.shields.io/badge/Auther--eryajf-ff69b4.svg?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAADZElEQVR4nO2ZX2iPURjHP/7/aZN/E21DaZvtwoVYyQUuGXLB/LtkLRcUhSJMSVwg3KCUJPJvLmRZtMQFLvwZhUJk/saGLWaYV6eet06n9/3tfd+9531/sW89td9z3vOc8z3nPOc8zzPoQQ+yAnlAA/AbcCzKR2ClTSL7LRNwNPkB5Noi0pggEQeYbovIh4SJLLBBojfwK2EiVTaIjEyYhANsskGkNAUi+2wQmZECkRM2iCxMgUi9DSKrxPhS7GOZjHXPhvGtYlwdMduYKWO9tmH8oBgvxj6KZawOoFfcxk+L8RzsI0fzkyFhO28EvqXg0FHlK1DtReRzFkzOCSmfvIhczIKJOSHlmheRgcAK4E4WTNDpQp4Ba4P4zxRgO3ArgSQqqDQDx4AKCWBDYwSwRDP4JWECG4CpQB9iwCTNsBsJl8srvxk4CtQBN4Enkre0GKQ7RaekCXgAXAcuAHuB1bLaZcAgrd+2uK78ai0PsfLSBshG70u9IDJmyUq2AYvlbD5N4Dg9l/EnArdFV9sdIlfEiLrNzFAlqPwE2kP2OaKNlyfH8Q9QFJVIixgepukqIuTdRRI3Be1TaczjnOgXRSXyTgwUarrBIVb4htbvcMA+nR7+UCdtc6MSOS8G9hj6+gjlnHEBd+WuMVaZ9FMyJiqRydrgB4B80VcFmFBtxALfFm3nlwPv48rfK7WoWDkc8jgpYq0eE/kOnAGG+4RBh3z6qTGOyzfIJeG2nQL6EQMmaEaTgtNdv+jKcFJwbI33XxEpAM76+IArrXIbFqVFpE0MuzeXF4nmEI9ecwZbhVo6GzsaxLhnniw74YQUVdDwwjppv2yzaPbIJ7HJdJz8RIX5JgYAL6V9vg0ifYEXMsAaj3Z3cpfkmPmhQAs5vHxgh+gbbdS0XMyTQdrkbdHhTiwTCdMHTCLl8hCqeGsalnFSO2JDNb3XxOZINqhkttFmfq8W4I1PbGcFuVr21qCloe7EarRvmzT9K01fYxAZJVmgA1yNKxwh4NF4q0Wr+UZs5JIxndskoVLoEskI1e/HRu6TCEpklR1ZebPcqk/YT9cu1UL190NgNCmhQGpfTjelLo2dMNEf2BkylXVF7eL6qAU3WyiVvCHIv7A7pBY2nizGWGC3FOr0XeoQZ96VIcbqAf8K/gLNGaTJ3vwbFgAAAABJRU5ErkJggg==)](https://github.com/eryajf)
 [![](https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-%E4%BA%8C%E4%B8%AB%E8%AE%B2%E6%A2%B5-d7b1bf?logo=Blogger)](https://wiki.eryajf.net)
 [![Eryajf WeChat](https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-%E8%BF%90%E7%BB%B4%E8%89%BA%E6%9C%AF-71f9fe?logo=WeChat)](https://y.gtimg.cn/music/photo_new/T053M000003iCCnF30PTi3.jpg)
@@ -40,41 +40,37 @@ width="100%"  height="2">
 
 <table>
   <tr>
-    <td><img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="Kubernetes" width="55" height="55" /></td>
-    <td><img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="55" height="55" /></td>
-    <td><img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="55" height="55" /></td>
-    <td><img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="Nginx" width="55" height="55" /></td>
-    <td><img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="55" height="55" /></td>
-    <td><img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="55" height="55" /></td>
-    <td><img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="REST API" width="55" height="55" /></td>
+    <td><img src="./images/techstack/kubernetes-icon.svg" alt="Kubernetes" width="55" height="55" /></td>
+    <td><img src="./images/techstack/docker-icon.svg" alt="Docker" width="55" height="55" /></td>
+    <td><img src="./images/techstack/github-icon.svg" alt="GitHub" width="55" height="55" /></td>
+    <td><img src="./images/techstack/nginx-icon.svg" alt="Nginx" width="55" height="55" /></td>
+    <td><img src="./images/techstack/mysql-icon.svg" alt="MySQL" width="55" height="55" /></td>
+    <td><img src="./images/techstack/aws-icon.svg" alt="AWS" width="55" height="55" /></td>
+    <td><img src="./images/techstack/restapi-icon.svg" alt="REST API" width="55" height="55" /></td>
   </tr>
 </table>
 
-[![My Skills](https://skillicons.dev/icons?i=github,githubactions,bash,md,vim,go,vue,gradle,ai,linux,docker,kubernetes,elasticsearch,git,gitlab,grafana,jenkins,bots,mongodb,mysql,sqlite,redis,nginx,vscode,atom,obsidian,ansible,prometheus,wordpress,aws)](https://github.com/eryajf)
+[![My Skills](./images/skills.svg)](https://github.com/eryajf)
 
 
 ### 💻 Stats
 
-<a href="https://trendshift.io/developers/1903" target="_blank"><img src="https://trendshift.io/api/badge/developers/1903" alt="eryajf | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/developers/1903" target="_blank"><img src="./images/trendshift.svg" alt="eryajf | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 <details open>
 <summary>点击展开 ...</summary>
 
 <div align="center">
 
-![](https://github-immortality.vercel.app/api?username=eryajf)
+![GitHub 修为](./images/immortality.svg)
 
 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="images/breakout-dark.svg"
+    srcset="https://raw.githubusercontent.com/eryajf/eryajf/master/images/breakout-dark.svg"
   />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="images/breakout-light.svg"
-  />
-  <img alt="Breakout Game" src="images/breakout-light.svg" />
+  <img alt="Breakout Game" src="./images/breakout-light.svg" />
 </picture>
 
 [![github-active](./profile-3d-contrib/profile-night-rainbow.svg)](https://raw.githubusercontent.com/eryajf/eryajf/master/profile-3d-contrib/profile-night-rainbow.svg)
@@ -166,21 +162,21 @@ width="100%"  height="2">
 
 ### 🥇 Badges
 
-<img align='right' src="https://kodama-sigma.vercel.app/eryajf.svg?theme=shore&tint=lang&species=sakura" width="600" />
+<img align='right' src="./images/kodama.svg" width="600" />
 
 <!-- my-badges start -->
-<a href="my-badges/github-anniversary-5.md"><img src="https://my-badges.github.io/my-badges/github-anniversary-5.png" alt="I joined GitHub 5 years ago." title="I joined GitHub 5 years ago." width="64"></a>
-<a href="my-badges/star-gazer.md"><img src="https://my-badges.github.io/my-badges/star-gazer.png" alt="I&apos;m a star gazer!" title="I&apos;m a star gazer!" width="64"></a>
-<a href="my-badges/covid-19.md"><img src="https://my-badges.github.io/my-badges/covid-19.png" alt="I rolled before Covid-19: Survivor of the Great TP Shortage" title="I rolled before Covid-19: Survivor of the Great TP Shortage" width="64"></a>
-<a href="my-badges/pr-collaboration-5.md"><img src="https://my-badges.github.io/my-badges/pr-collaboration-5.png" alt="I have participated in pull requests with 5 or more people" title="I have participated in pull requests with 5 or more people" width="64"></a>
-<a href="my-badges/pr-collaboration-10.md"><img src="https://my-badges.github.io/my-badges/pr-collaboration-10.png" alt="I have participated in pull requests with 10 or more people" title="I have participated in pull requests with 10 or more people" width="64"></a>
-<a href="my-badges/this-is-fine.md"><img src="https://my-badges.github.io/my-badges/this-is-fine.png" alt="I merged a PR with failing checks" title="I merged a PR with failing checks" width="64"></a>
-<a href="my-badges/the-ultimate-question.md"><img src="https://my-badges.github.io/my-badges/the-ultimate-question.png" alt="I found the answer to the ultimate question of life, the universe, and everything!" title="I found the answer to the ultimate question of life, the universe, and everything!" width="64"></a>
-<a href="my-badges/polite-coder.md"><img src="https://my-badges.github.io/my-badges/polite-coder.png" alt="I am a polite coder." title="I am a polite coder." width="64"></a>
-<a href="my-badges/self-upvote.md"><img src="https://my-badges.github.io/my-badges/self-upvote.png" alt="I liked my own comment so much that I upvoted it." title="I liked my own comment so much that I upvoted it." width="64"></a>
-<a href="my-badges/old-issue-1.md"><img src="https://my-badges.github.io/my-badges/old-issue-1.png" alt="I closed an issue that was open for a year" title="I closed an issue that was open for a year" width="64"></a>
-<a href="my-badges/public-keys-3.md"><img src="https://my-badges.github.io/my-badges/public-keys-3.png" alt="I have three public keys" title="I have three public keys" width="64"></a>
-<a href="my-badges/pr-collaboration-15.md"><img src="https://my-badges.github.io/my-badges/pr-collaboration-15.png" alt="I have participated in pull requests with 15 or more people" title="I have participated in pull requests with 15 or more people" width="64"></a>
-<a href="my-badges/pr-collaboration-20.md"><img src="https://my-badges.github.io/my-badges/pr-collaboration-20.png" alt="I have participated in pull requests with 20 or more people" title="I have participated in pull requests with 20 or more people" width="64"></a>
-<a href="my-badges/pr-collaboration-25.md"><img src="https://my-badges.github.io/my-badges/pr-collaboration-25.png" alt="I have participated in pull requests with 25 or more people" title="I have participated in pull requests with 25 or more people" width="64"></a>
+<a href="my-badges/github-anniversary-5.md"><img src="./images/badges/github-anniversary-5.png" alt="I joined GitHub 5 years ago." title="I joined GitHub 5 years ago." width="64"></a>
+<a href="my-badges/star-gazer.md"><img src="./images/badges/star-gazer.png" alt="I&apos;m a star gazer!" title="I&apos;m a star gazer!" width="64"></a>
+<a href="my-badges/covid-19.md"><img src="./images/badges/covid-19.png" alt="I rolled before Covid-19: Survivor of the Great TP Shortage" title="I rolled before Covid-19: Survivor of the Great TP Shortage" width="64"></a>
+<a href="my-badges/pr-collaboration-5.md"><img src="./images/badges/pr-collaboration-5.png" alt="I have participated in pull requests with 5 or more people" title="I have participated in pull requests with 5 or more people" width="64"></a>
+<a href="my-badges/pr-collaboration-10.md"><img src="./images/badges/pr-collaboration-10.png" alt="I have participated in pull requests with 10 or more people" title="I have participated in pull requests with 10 or more people" width="64"></a>
+<a href="my-badges/this-is-fine.md"><img src="./images/badges/this-is-fine.png" alt="I merged a PR with failing checks" title="I merged a PR with failing checks" width="64"></a>
+<a href="my-badges/the-ultimate-question.md"><img src="./images/badges/the-ultimate-question.png" alt="I found the answer to the ultimate question of life, the universe, and everything!" title="I found the answer to the ultimate question of life, the universe, and everything!" width="64"></a>
+<a href="my-badges/polite-coder.md"><img src="./images/badges/polite-coder.png" alt="I am a polite coder." title="I am a polite coder." width="64"></a>
+<a href="my-badges/self-upvote.md"><img src="./images/badges/self-upvote.png" alt="I liked my own comment so much that I upvoted it." title="I liked my own comment so much that I upvoted it." width="64"></a>
+<a href="my-badges/old-issue-1.md"><img src="./images/badges/old-issue-1.png" alt="I closed an issue that was open for a year" title="I closed an issue that was open for a year" width="64"></a>
+<a href="my-badges/public-keys-3.md"><img src="./images/badges/public-keys-3.png" alt="I have three public keys" title="I have three public keys" width="64"></a>
+<a href="my-badges/pr-collaboration-15.md"><img src="./images/badges/pr-collaboration-15.png" alt="I have participated in pull requests with 15 or more people" title="I have participated in pull requests with 15 or more people" width="64"></a>
+<a href="my-badges/pr-collaboration-20.md"><img src="./images/badges/pr-collaboration-20.png" alt="I have participated in pull requests with 20 or more people" title="I have participated in pull requests with 20 or more people" width="64"></a>
+<a href="my-badges/pr-collaboration-25.md"><img src="./images/badges/pr-collaboration-25.png" alt="I have participated in pull requests with 25 or more people" title="I have participated in pull requests with 25 or more people" width="64"></a>
 <!-- my-badges end -->

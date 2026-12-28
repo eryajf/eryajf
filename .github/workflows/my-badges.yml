@@ -12,7 +12,23 @@ jobs:
   my-badges:
     runs-on: ubuntu-latest
     steps:
-      - name: Update My Badges
-        run: npx update-my-badges ${{github.repository_owner}}
+      # The CLI uses ./repo as its checkout. Generate without pushing external URLs.
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: master
+      - name: Generate badges locally
+        run: npx --yes update-my-badges@1.0.247 "$GITHUB_REPOSITORY_OWNER" --dryrun
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish badges with local images
+        working-directory: repo
+        run: |
+          python3 .github/scripts/profile.py badges
+          git add README.md images/badges my-badges
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update badges'
+          git pull --rebase origin master
+          git push origin HEAD:master

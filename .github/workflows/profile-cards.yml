@@ -1,0 +1,29 @@
+name: Refresh profile cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Run before the daily CNB sync at 06:00 UTC. GITHUB_TOKEN pushes skip push workflows.
+    - cron: '31 5 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - name: Refresh and publish cards
+        run: |
+          python3 .github/scripts/profile.py cards
+          git add images/immortality.svg images/kodama.svg images/trendshift.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: refresh profile cards'
+          git pull --rebase origin master
+          git push origin HEAD:master
